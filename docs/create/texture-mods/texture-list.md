@@ -219,8 +219,8 @@ These textures determine what is tintable and what isn't - they use the RGB chan
 | RoadDirt | Dirt road | _D ||||| _N || _R ||| _HueMask | 
 | RoadIce | Bobsleigh | _D | _H ||||||||| _HueMask | 
 | RoadTech | Tech road | _D ||||| _N || _R ||| _HueMask | 
-| RoadVista | Vista asphalt road | _D ||||| _N || _R ||| _HueMask | 
-| RoadVistaPy | Vista asphalt road | _D ||||| _N || _R |||| 
+| RoadVista | Vista tarmac road | _D ||||| _N || _R ||| _HueMask | 
+| RoadVistaPy | Vista tarmac road | _D ||||| _N || _R |||| 
 | ScreenBack | Back of signs | _D ||||| _N || _R |||| 
 | ScreenPusher | Pusher screen | _D | _H | _I | _L || _N || _R |||| 
 | Show4x1 | |||||||||||| 
